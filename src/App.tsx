@@ -14,7 +14,6 @@ function App() {
   // Handle adding a new task
   const handleAddTask = (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    console.log(e.currentTarget.task.value);
     createTask({ text: e.currentTarget.task.value });
   };
 
